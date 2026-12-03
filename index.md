@@ -31,8 +31,13 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
   <ul class="pub-list">
     <li>
       <h3><a href="https://github.com/amunozo/jobfacts">jobfacts: deployed job-posting pipeline and hybrid search service</a></h3>
-      <p class="pub-venue">Collects AI and data job postings daily from about 190 employer job boards into PostgreSQL (pgvector). A classifier model fills a fixed schema per posting (work mode, remote from Switzerland, language level, seniority), each value with the sentence from the posting that supports it, so every fact can be checked (90–100% accuracy across 10 fields on a held-out set of 50 postings in English, German, and French). Combines full-text and vector search (Mistral embeddings, reciprocal rank fusion) behind a FastAPI service and web UI deployed on AWS Lightsail (Docker Compose, Caddy HTTPS, systemd daily runs), with about 940 pytest tests and an encrypted CI accuracy regression gate in GitHub Actions. Built with coding agents under my direction.</p>
+      <p class="pub-venue">Collects AI and data job postings daily from about 190 employer job boards into PostgreSQL (pgvector). A classifier model fills a fixed schema per posting (work mode, remote from Switzerland, language level, seniority), each value with the sentence from the posting that supports it, so every fact can be checked (90–100% accuracy across 10 fields on a held-out set of 50 postings in English, German, and French). Combines full-text and vector search (Mistral embeddings, reciprocal rank fusion) behind a FastAPI service and web UI deployed on AWS Lightsail (Docker Compose, Caddy HTTPS, systemd daily runs), with about 940 pytest tests and an encrypted CI accuracy regression gate in GitHub Actions.</p>
       <p class="pub-code"><a href="https://github.com/amunozo/jobfacts">View code</a></p>
+    </li>
+    <li>
+      <h3><a href="https://github.com/amunozo/gemma4-developer-agent">Gemma 4 Developer Agent (Kaggle, small-model track)</a></h3>
+      <p class="pub-venue">Deterministic four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (locate, patch, check, finish) with isolated stage context and compile, import, and exact-stem test gates. Replacing open-ended agent loops roughly doubled E4B's average solve rate across both hidden competition sets (4.2% to 8.9% on the live set, 3.7% to 6.7% on the final set across 21 valid runs). Changes were gated by paired local vLLM evaluations and audited on a 118-task / 100-unseen-repo holdout that caught test-gate overfitting and ruled out 5+ LoRA adapters.</p>
+      <p class="pub-code"><a href="https://github.com/amunozo/gemma4-developer-agent">View code</a></p>
     </li>
     <li>
       <h3><a href="https://github.com/amunozo/apertus-swissgov-rsd">Reading Cross-Lingual Semantic Differences from Apertus</a></h3>

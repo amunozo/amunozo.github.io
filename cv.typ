@@ -22,6 +22,10 @@
 #let email = "alberto.munoz.ortiz@proton.me"
 #let github = "github.com/amunozo"
 
+#set page(margin: (x: 1.35cm, y: 1.1cm))
+#set par(leading: 0.52em)
+#set list(tight: true)
+
 #show: resume.with(
   author: name,
   email: email,
@@ -29,7 +33,7 @@
   linkedin: "linkedin.com/in/alberto-muñoz-ortiz-683470106",
   accent-color: "#26428c",
   font: "New Computer Modern",
-  font-size: 9.25pt,
+  font-size: 9.1pt,
   paper: "a4",
   author-position: center,
   personal-info-position: center,
@@ -96,6 +100,13 @@ AI engineer and researcher with a PhD in Computer Science and a BSc in Physics. 
 )
 - Detected word-level meaning differences between translated Swiss government pages using middle-layer hidden states and contrastive surprisal from a frozen Apertus 8B: 37.4 Spearman against human labels, vs. 17.1 for the best released baseline.
 
+#project(
+  name: "Gemma 4 Developer Agent (Kaggle, small-model)",
+  url: "github.com/amunozo/gemma4-developer-agent",
+  dates: "Sep – Dec 2026",
+)
+- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), roughly doubling solve rate over open loops on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final); audited overfitting on 100 unseen repos.
+
 == Education
 
 #edu(
@@ -127,7 +138,7 @@ AI engineer and researcher with a PhD in Computer Science and a BSc in Physics. 
 == Skills
 
 - *Research:* LLM evaluation, robustness, multilingual/dialect transfer, information extraction, hybrid retrieval, error analysis
-- *ML stack:* Python, PyTorch, Hugging Face (Transformers, Datasets), scikit-learn, pandas, NumPy, SciPy, spaCy, NLTK
+- *ML stack:* Python, PyTorch, Hugging Face (Transformers, Datasets), vLLM, scikit-learn, pandas, NumPy, SciPy, spaCy
 - *Infrastructure:* FastAPI, PostgreSQL/pgvector, Docker, Kubernetes, Slurm, Run:ai, AWS, GitHub Actions, Linux, pytest
 - *Working knowledge:* OpenAI API, LLM-as-a-judge, RAG, LoRA/QLoRA
 - *Languages:* Spanish (Native), English (C2), French (B2), German (B1), Chinese (A2)

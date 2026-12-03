@@ -7,7 +7,7 @@
 #let email = "alberto.munoz.ortiz@proton.me"
 #let website = "amunozo.com"
 
-#set page(margin: (x: 1.45cm, y: 1.15cm))
+#set page(margin: (x: 1.4cm, y: 1.05cm))
 #set text(size: 9.4pt)
 #set par(leading: 0.5em)
 #set list(tight: true)
@@ -19,6 +19,7 @@
  github: website,
  accent-color: "#26428c",
  font: "New Computer Modern",
+ font-size: 9.25pt,
  paper: "a4",
  author-position: center,
  personal-info-position: center,
@@ -40,9 +41,9 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  dates: dates-helper(start-date: "Mar 2021", end-date: "Jun 2026"),
 )
 - Compared human news text with output from six LLMs (three families, four sizes) across morphological, syntactic, psychometric, and sociolinguistic features. Negative emotions rose with model size, and five of the six models amplified the sexist bias found in human text (_Artificial Intelligence Review_, 2024).
-- Designed a robustness evaluation for parsers on 14 UD treebanks with increasing rates of adversarial typos. Morphological tags made transition- and graph-based parsers degrade faster but helped sequence-labeling parsers (Findings of ACL 2023).
+- Designed a robustness evaluation for parsers on 14 UD treebanks with adversarial typos: morphological tags degraded transition- and graph-based parsers faster but helped sequence-labeling parsers (Findings of ACL 2023).
 - Assessed how mBERT, XLM-RoBERTa, and CANINE encode syntax on 13 dependency and 10 constituent treebanks. Whether a language appeared in pre-training mattered more than the amount of task data, and subword models represented syntax better than character-level ones (IJCNLP-AACL 2023).
-- Developed sequence-labeling methods for dependency, constituent, and semantic parsing, and recast nested named entity recognition as linear-time token classification, close in accuracy to quadratic-time methods (Findings of EMNLP 2025).
+- Developed sequence-labeling methods for dependency, constituent, and semantic parsing, recasting nested NER as linear-time token classification close in accuracy to quadratic-time methods (Findings of EMNLP 2025).
 - Built reusable PyTorch and Hugging Face frameworks for training and evaluation; ran reproducible workflows on GPU clusters with Docker, Kubernetes, Slurm, Run:ai, and Weights & Biases.
 - Contributed to the ERC Starting Grant project #link("https://fastparse.grupolys.org/")[FASTPARSE] on fast and accurate parsing.
 
@@ -79,7 +80,7 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  url: "github.com/amunozo/apertus-swissgov-rsd",
  dates: "Oct 2026",
 )
-- Detected word-level meaning differences between parallel Swiss government web pages (English vs. German, French, and Italian) using Apertus 8B as a frozen reader. A logistic regression head over middle-layer hidden-state alignment and contrastive surprisal reached 37.4 Spearman on the held-out test, vs. 17.1 for the best released baseline.
+- Detected word-level meaning differences between parallel Swiss government pages (EN vs. DE, FR, IT) using frozen Apertus 8B: a logistic regression head over middle-layer hidden-state alignment and contrastive surprisal reached 37.4 Spearman on test, vs. 17.1 for the best baseline.
 - Layer choice mattered most: the benchmark's last-layer recipe scored 6.9 on development data and the best middle layer 30.0. Released the code with a CPU Docker pipeline that reproduces the test score.
 
 #project(
@@ -87,9 +88,16 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  url: "github.com/amunozo/jobfacts",
  dates: dates-helper(start-date: "Nov 2026", end-date: "present"),
 )
-- Collects AI and data job postings daily from about 190 employer job boards into PostgreSQL (pgvector). A classifier model fills a fixed schema per posting (work mode, remote from Switzerland, language level, seniority), each value with its supporting sentence.
-- Hybrid full-text and vector search (Mistral embeddings, reciprocal rank fusion, similarity floor), evaluated across three embedding models on past applications; 90–100% accuracy across 10 fields on 50 held-out EN/DE/FR postings.
-- Deployed on AWS Lightsail (FastAPI, Docker Compose, Caddy HTTPS, systemd daily runs) with about 940 pytest tests and an encrypted CI accuracy regression gate in GitHub Actions. Built with coding agents under my direction.
+- Collects AI and data postings daily from about 190 employer boards into PostgreSQL (pgvector); a classifier fills a fixed schema with supporting quotes (90–100% across 10 fields on 50 held-out EN/DE/FR postings).
+- Hybrid full-text and vector search (Mistral embeddings, RRF) on AWS Lightsail (FastAPI, Docker Compose, Caddy HTTPS, systemd), with about 940 pytest tests and a CI accuracy gate.
+
+#project(
+ name: "Gemma 4 Developer Agent (Kaggle, small-model)",
+ url: "github.com/amunozo/gemma4-developer-agent",
+ dates: "Sep – Dec 2026",
+)
+- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), roughly doubling solve rate on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final).
+- Evaluated changes with paired local vLLM runs (103 leak-filtered dev tasks) and a 118-task / 100-unseen-repo holdout audit that caught test-gate overfitting, ruling out 5+ LoRA adapters and LLM patch judges under frozen bars.
 
 #pagebreak()
 
@@ -123,7 +131,7 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
 
 - *Research areas:* LLM evaluation, robustness and perturbation testing, multilingual and dialect transfer, data-efficient NLP, structured prediction, information extraction, hybrid retrieval, probing, error analysis
 - *ML stack:* Python, PyTorch, Hugging Face (Transformers, Datasets), scikit-learn, pandas, NumPy, SciPy, spaCy, NLTK
-- *Infrastructure:* FastAPI, SQL (PostgreSQL/pgvector, SQLite), Docker, Kubernetes, Slurm, Run:ai, AWS Lightsail, Git, GitHub Actions (CI), Linux, pytest, Weights & Biases
+- *Infrastructure:* FastAPI, vLLM, SQL (PostgreSQL/pgvector, SQLite), Docker, Kubernetes, Slurm, Run:ai, AWS Lightsail, Git, GitHub Actions (CI), Linux, pytest, Weights & Biases
 - *Languages:* Spanish (Native), English (C2), French (B2), German (B1), Chinese (A2)
 
 == Selected Publications
