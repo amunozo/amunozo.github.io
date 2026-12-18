@@ -23,13 +23,13 @@ description: Random ideas I decided to build.
     </div>
   </li>
   <li class="misc-card">
-    <a class="misc-card__media" href="https://petanque.amunozo.com/">
+    <a class="misc-card__media" href="{{ '/petanque/' | relative_url }}">
       <img src="{{ '/assets/images/misc/petanque.png' | relative_url }}" alt="Pétanque game preview showing boules on a village square court" loading="lazy">
     </a>
     <div class="misc-card__body">
-      <h2><a href="https://petanque.amunozo.com/">Pétanque</a></h2>
+      <h2><a href="{{ '/petanque/' | relative_url }}">Pétanque</a></h2>
       <p class="misc-card__desc">Web pétanque game built with Three.js and TypeScript. Practice alone, play a friend on the same device, or take on the computer.</p>
-      <p class="misc-card__links"><a href="https://petanque.amunozo.com/">Play</a> <a href="https://github.com/amunozo/petanque">View code</a></p>
+      <p class="misc-card__links"><a href="{{ '/petanque/' | relative_url }}">Play</a> <a href="https://github.com/amunozo/petanque">View code</a></p>
     </div>
   </li>
 </ul>
