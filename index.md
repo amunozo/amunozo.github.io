@@ -36,7 +36,7 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
     </li>
     <li>
       <h3><a href="https://github.com/amunozo/gemma4-developer-agent">Gemma 4 Developer Agent (Kaggle, small-model track)</a></h3>
-      <p class="pub-venue">Deterministic four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (locate, patch, check, finish) with isolated stage context and compile, import, and exact-stem test gates. Replacing open-ended agent loops roughly doubled E4B's average solve rate across both hidden competition sets (4.2% to 8.9% on the live set, 3.7% to 6.7% on the final set across 21 valid runs). Changes were gated by paired local vLLM evaluations and audited on a 118-task / 100-unseen-repo holdout that caught test-gate overfitting and ruled out 5+ LoRA adapters.</p>
+      <p class="pub-venue">Deterministic four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (locate, patch, check, finish) with isolated stage context and compile, import, and exact-stem test gates. The staged design raised E4B's average solve rate over my earlier agents on both hidden competition sets (4.2% to 8.9% on the live set, 3.7% to 6.7% on the final set across 21 valid runs). Changes were gated by paired local vLLM evaluations and audited on a 118-task / 100-unseen-repo holdout that caught test-gate overfitting and ruled out 5+ LoRA adapters.</p>
       <p class="pub-code"><a href="https://github.com/amunozo/gemma4-developer-agent">View code</a></p>
     </li>
     <li>
@@ -56,15 +56,15 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
     <li>
       <h3><a href="https://link.springer.com/article/10.1007/s10462-024-10903-2">Contrasting Linguistic Patterns in Human and LLM-Generated News Text</a></h3>
       <p class="pub-authors"><strong>Alberto Muñoz-Ortiz</strong>, Carlos Gómez-Rodríguez, and David Vilares.</p>
-      <p class="pub-venue">Artificial Intelligence Review, 2024. 306 citations; cited in <a href="https://www.theguardian.com/commentisfree/2026/apr/14/ai-language-human-speech">The Guardian</a>.</p>
-      <p class="pub-venue">Compares human news text with the output of six LLMs. Negative emotions rose with model size, and five of the six models amplified the sexist bias found in human text.</p>
+      <p class="pub-venue">Artificial Intelligence Review, 2024. 309 citations; cited in <a href="https://www.theguardian.com/commentisfree/2026/apr/14/ai-language-human-speech">The Guardian</a>.</p>
+      <p class="pub-venue">Compares human news text with the output of six LLMs. Human text had a richer vocabulary and more varied sentences, and the models were more like each other than like humans.</p>
       <p class="pub-code"><a href="https://github.com/amunozo/linguistic_patterns_LLMs" aria-label="Code for Contrasting Linguistic Patterns in Human and LLM-Generated News Text">View code</a></p>
     </li>
     <li>
       <h3><a href="https://aclanthology.org/2025.coling-main.427/">Evaluating Pixel Language Models on Non-Standardized Languages</a></h3>
       <p class="pub-authors"><strong>Alberto Muñoz-Ortiz</strong>, Verena Blaschke, and Barbara Plank.</p>
       <p class="pub-venue">COLING 2025.</p>
-      <p class="pub-venue">Pretrains a tokenizer-free pixel language model on German and tests transfer to Swiss German, Bavarian, Alsatian, and Low Saxon. It beat token-based models on POS tagging, parsing, and intent detection, by up to 26 points in some settings.</p>
+      <p class="pub-venue">Pretrains a tokenizer-free pixel language model on German and tests transfer to Swiss German, Bavarian, Alsatian, and Low Saxon. It beat token-based models on most dialect tests for POS tagging, parsing, and intent detection (Swiss German intent detection: 83.8% vs. 62.4%).</p>
       <p class="pub-code"><a href="https://huggingface.co/amunozo/pixel-base-german" aria-label="Model for Evaluating Pixel Language Models on Non-Standardized Languages">Model on Hugging Face</a></p>
     </li>
   </ul>
