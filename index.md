@@ -115,7 +115,7 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
   <ul class="pub-list">
     <li>
       <h3><a href="https://aclanthology.org/2023.ijcnlp-main.23/">Assessment of Pre-Trained Models Across Languages and Grammars</a></h3>
-      <p class="pub-authors"><strong>Alberto Muñoz-Ortiz</strong>, Carlos Gómez-Rodríguez, and David Vilares.</p>
+      <p class="pub-authors"><strong>Alberto Muñoz-Ortiz</strong>, David Vilares, and Carlos Gómez-Rodríguez.</p>
       <p class="pub-venue">IJCNLP-AACL 2023, Bali, Indonesia.</p>
     </li>
     <li>
@@ -140,7 +140,7 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
       <p class="pub-venue">IJCNLP-AACL 2022, Online.</p>
     </li>
     <li>
-      <h3><a href="https://aclanthology.org/2022.insights-1.7/">Cross-lingual Inflection as a Data Augmentation Method</a></h3>
+      <h3><a href="https://aclanthology.org/2022.insights-1.7/">Cross-lingual Inflection as a Data Augmentation Method for Parsing</a></h3>
       <p class="pub-authors"><strong>Alberto Muñoz-Ortiz</strong>, Carlos Gómez-Rodríguez, and David Vilares.</p>
       <p class="pub-venue">3rd Workshop on Insights from Negative Results in NLP, Dublin, Ireland.</p>
     </li>

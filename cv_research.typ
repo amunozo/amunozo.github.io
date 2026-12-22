@@ -146,17 +146,17 @@ Full list on #link("https://scholar.google.com/citations?user=sS5dz4QAAAAJ")[Goo
 
 - Inés Veiga Menéndez, *Alberto Muñoz-Ortiz*, and David Vilares. #link("http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6673")[_On the Impact of Syntactic Infusion for Gender Categorization Across Contextual Dimensions_]. Revista de Procesamiento de Lenguaje Natural, 2025.
 - *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, and David Vilares. #link("https://portalinvestigacion.udc.gal/documentos/67e30317d40c1252cde1f95d?lang=gl")[_Demographic Background Prompting Does Not Affect Linguistic Features on LLM-Generated News Texts_]. XoveTIC 2024.
-- *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, and David Vilares. #link("https://aclanthology.org/2023.ijcnlp-main.23/")[_Assessment of Pre-Trained Models Across Languages and Grammars_]. IJCNLP-AACL 2023.
+- *Alberto Muñoz-Ortiz*, David Vilares, and Carlos Gómez-Rodríguez. #link("https://aclanthology.org/2023.ijcnlp-main.23/")[_Assessment of Pre-Trained Models Across Languages and Grammars_]. IJCNLP-AACL 2023.
 - *Alberto Muñoz-Ortiz* and David Vilares. #link("https://ruc.udc.es/dspace/handle/2183/33478")[_LyS A Coruña at GUA-SPA\@IberLEF2023: Multi-Task Learning with Large Language Model Encoders for Guarani-Spanish Code Switching Analysis_]. IberLEF 2023.
 - *Alberto Muñoz-Ortiz* and David Vilares. #link("https://aclanthology.org/2023.findings-acl.459/")[_Another Dead End for Morphological Tags? Perturbed Inputs and Parsing_]. Findings of ACL 2023.
 - *Alberto Muñoz-Ortiz*, Mark Anderson, David Vilares, and Carlos Gómez-Rodríguez. #link("https://aclanthology.org/2022.aacl-short.16/")[_Parsing Linearizations Appreciate PoS Tags - but Some Are Fussy about Errors_]. IJCNLP-AACL 2022.
-- *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, and David Vilares. #link("https://aclanthology.org/2022.insights-1.7/")[_Cross-lingual Inflection as a Data Augmentation Method_]. 3rd Workshop on Insights from Negative Results in NLP, 2022.
+- *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, and David Vilares. #link("https://aclanthology.org/2022.insights-1.7/")[_Cross-lingual Inflection as a Data Augmentation Method for Parsing_]. 3rd Workshop on Insights from Negative Results in NLP, 2022.
 - *Alberto Muñoz-Ortiz*, Michalina Strzyz, and David Vilares. #link("https://aclanthology.org/2021.ranlp-1.111/")[_Not All Linearizations Are Equally Data-Hungry in Sequence Labeling Parsing_]. RANLP 2021.
 
 == Teaching & Supervision
 
 - *Teaching:* Programming Fundamentals II, BSc in Data Science and Engineering, University of A Coruña (45 h per year, 2022–23 and 2023–24); Natural Language Processing and Text Mining, University of A Coruña (2024–25); Automata Theory and Formal Languages, BSc in Computer Science, University of Vigo (guest lecturer, 20 h, 2023–24).
-- *Supervision:* Co-supervised two BSc final-year theses (2024).
+- *Supervision:* Co-supervised a BSc final-year thesis on NLP models for moderating Reddit forums (2024).
 
 == Academic Service & Peer Review
 
