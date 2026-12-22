@@ -40,10 +40,10 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  company: "University of A Coruña",
  dates: dates-helper(start-date: "Mar 2021", end-date: "Jun 2026"),
 )
-- Compared human news text with output from six LLMs (three families, four sizes) across morphological, syntactic, psychometric, and sociolinguistic features. Negative emotions rose with model size, and five of the six models amplified the sexist bias found in human text (_Artificial Intelligence Review_, 2024).
+- Compared human news text with output from six LLMs (three families, four sizes) across morphological, syntactic, psychometric, and sociolinguistic features. Human text had a richer vocabulary and more varied sentences, and the models were more like each other than like humans (_Artificial Intelligence Review_, 2024).
 - Designed a robustness evaluation for parsers on 14 UD treebanks with adversarial typos: morphological tags degraded transition- and graph-based parsers faster but helped sequence-labeling parsers (Findings of ACL 2023).
 - Assessed how mBERT, XLM-RoBERTa, and CANINE encode syntax on 13 dependency and 10 constituent treebanks. Whether a language appeared in pre-training mattered more than the amount of task data, and subword models represented syntax better than character-level ones (IJCNLP-AACL 2023).
-- Developed sequence-labeling methods for dependency, constituent, and semantic parsing, recasting nested NER as linear-time token classification close in accuracy to quadratic-time methods (Findings of EMNLP 2025).
+- Applied sequence labeling to dependency and constituency parsing, and recast nested NER as linear-time token classification close in accuracy to quadratic-time methods (Findings of EMNLP 2025).
 - Built reusable PyTorch and Hugging Face frameworks for training and evaluation; ran reproducible workflows on GPU clusters with Docker, Kubernetes, Slurm, Run:ai, and Weights & Biases.
 - Contributed to the ERC Starting Grant project #link("https://fastparse.grupolys.org/")[FASTPARSE] on fast and accurate parsing.
 
@@ -63,7 +63,7 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  dates: dates-helper(start-date: "Jul 2023", end-date: "Oct 2023"),
 )
 - Pretrained a pixel-based (tokenizer-free) language model from scratch on German text on four 80 GB A100 GPUs and released it on #link("https://huggingface.co/amunozo/pixel-base-german")[Hugging Face].
-- In zero-shot transfer to Swiss German, Bavarian, Alsatian, and Low Saxon, it outperformed token-based models on POS tagging, dependency parsing, and intent detection by up to 26 points, but not on topic classification (COLING 2025).
+- In zero-shot transfer to Swiss German, Bavarian, Alsatian, and Low Saxon, it outperformed token-based models on most POS tagging, dependency parsing, and intent detection tests (Swiss German intent detection: 83.8% vs. 62.4%), but not on topic classification (COLING 2025).
 
 #work(
  title: "Python Developer Intern",
@@ -80,7 +80,7 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  url: "github.com/amunozo/apertus-swissgov-rsd",
  dates: "Oct 2026",
 )
-- Detected word-level meaning differences between parallel Swiss government pages (EN vs. DE, FR, IT) using frozen Apertus 8B: a logistic regression head over middle-layer hidden-state alignment and contrastive surprisal reached 37.4 Spearman on test, vs. 17.1 for the best baseline.
+- Detected word-level meaning differences between parallel Swiss government pages (EN vs. DE, FR, IT) using frozen Apertus 8B: a logistic regression head over middle-layer hidden-state alignment and contrastive surprisal reached 37.4 Spearman on test, vs. 17.1 for the best released baseline.
 - Layer choice mattered most: the benchmark's last-layer recipe scored 6.9 on development data and the best middle layer 30.0. Released the code with a CPU Docker pipeline that reproduces the test score.
 
 #project(
@@ -96,7 +96,7 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  url: "github.com/amunozo/gemma4-developer-agent",
  dates: "Sep – Dec 2026",
 )
-- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), roughly doubling solve rate on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final).
+- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), raising the solve rate over my earlier agents on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final).
 - Evaluated changes with paired local vLLM runs (103 leak-filtered dev tasks) and a 118-task / 100-unseen-repo holdout audit that caught test-gate overfitting, ruling out 5+ LoRA adapters and LLM patch judges under frozen bars.
 
 #pagebreak()
@@ -140,7 +140,7 @@ Full list on #link("https://scholar.google.com/citations?user=sS5dz4QAAAAJ")[Goo
 
 - *Alberto Muñoz-Ortiz*, David Vilares, Caio Corro, and Carlos Gómez-Rodríguez. #link("https://aclanthology.org/2025.findings-emnlp.530/")[_Nested Named Entity Recognition as Single-Pass Sequence Labeling_]. Findings of EMNLP 2025.
 - *Alberto Muñoz-Ortiz*, Verena Blaschke, and Barbara Plank. #link("https://aclanthology.org/2025.coling-main.427/")[_Evaluating Pixel Language Models on Non-Standardized Languages_]. COLING 2025.
-- *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, and David Vilares. #link("https://link.springer.com/article/10.1007/s10462-024-10903-2")[_Contrasting Linguistic Patterns in Human and LLM-Generated News Text_]. Artificial Intelligence Review, 2024. 306 citations; cited in #link("https://www.theguardian.com/commentisfree/2026/apr/14/ai-language-human-speech")[_The Guardian_].
+- *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, and David Vilares. #link("https://link.springer.com/article/10.1007/s10462-024-10903-2")[_Contrasting Linguistic Patterns in Human and LLM-Generated News Text_]. Artificial Intelligence Review, 2024. 309 citations; cited in #link("https://www.theguardian.com/commentisfree/2026/apr/14/ai-language-human-speech")[_The Guardian_].
 
 == Additional Publications
 

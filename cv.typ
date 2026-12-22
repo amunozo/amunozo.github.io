@@ -54,7 +54,7 @@ AI engineer and researcher with a PhD in Computer Science and a BSc in Physics. 
   company: "University of A Coruña",
   dates: dates-helper(start-date: "Mar 2021", end-date: "Jun 2026"),
 )
-- Compared text from six LLMs with human-written news on word use, sentence structure, emotion, and gender bias. Negative emotions rose with model size, and five of the six models amplified the sexist bias in human text.
+- Compared text from six LLMs with human-written news on word use, sentence structure, emotion, and gender bias. Human text had a richer vocabulary and more varied sentences, and the models were more like each other than like humans.
 - Designed a robustness evaluation for syntactic parsers on text with increasing amounts of typos, in 14 languages.
 - Assessed how multilingual token-based and character-based encoders represent syntax across treebanks: a language's presence in the pre-training data mattered more than task data size, and token-based models represented syntax better.
 - Built reusable PyTorch and Hugging Face training and evaluation code; ran reproducible GPU experiments with Docker, Kubernetes, Slurm, Run:ai, and Weights & Biases.
@@ -73,7 +73,7 @@ AI engineer and researcher with a PhD in Computer Science and a BSc in Physics. 
   company: "Ludwig-Maximilian University",
   dates: dates-helper(start-date: "Jul 2023", end-date: "Oct 2023"),
 )
-- Pretrained a pixel-based (tokenizer-free) German language model from scratch on four A100 GPUs (#link("https://huggingface.co/amunozo/pixel-base-german")[Hugging Face]); in zero-shot tests on Swiss German and other dialects it beat token-based models on most tasks, by up to 26 points.
+- Pretrained a pixel-based (tokenizer-free) German language model from scratch on four A100 GPUs (#link("https://huggingface.co/amunozo/pixel-base-german")[Hugging Face]); in zero-shot tests on Swiss German and other dialects it beat token-based models on most tasks (Swiss German intent detection: 83.8% vs. 62.4%).
 
 #work(
   title: "Python Developer Intern",
@@ -105,7 +105,7 @@ AI engineer and researcher with a PhD in Computer Science and a BSc in Physics. 
   url: "github.com/amunozo/gemma4-developer-agent",
   dates: "Sep – Dec 2026",
 )
-- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), roughly doubling solve rate over open loops on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final); audited overfitting on 100 unseen repos.
+- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), raising the solve rate over my earlier agents on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final); audited overfitting on 100 unseen repos.
 
 == Education
 
@@ -133,7 +133,7 @@ AI engineer and researcher with a PhD in Computer Science and a BSc in Physics. 
 == Selected Publications
 
 - *Alberto Muñoz-Ortiz*, Verena Blaschke, Barbara Plank. #link("https://aclanthology.org/2025.coling-main.427/")[_Evaluating Pixel Language Models on Non-Standardized Languages_]. COLING 2025.
-- *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, David Vilares. #link("https://link.springer.com/article/10.1007/s10462-024-10903-2")[_Contrasting Linguistic Patterns in Human and LLM-Generated News Text_]. Artificial Intelligence Review, 2024. 306 citations; cited in #link("https://www.theguardian.com/commentisfree/2026/apr/14/ai-language-human-speech")[_The Guardian_].
+- *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, David Vilares. #link("https://link.springer.com/article/10.1007/s10462-024-10903-2")[_Contrasting Linguistic Patterns in Human and LLM-Generated News Text_]. Artificial Intelligence Review, 2024. 309 citations; cited in #link("https://www.theguardian.com/commentisfree/2026/apr/14/ai-language-human-speech")[_The Guardian_].
 
 == Skills
 
