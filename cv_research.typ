@@ -144,7 +144,8 @@ Full list on #link("https://scholar.google.com/citations?user=sS5dz4QAAAAJ")[Goo
 
 == Additional Publications
 
-- Inés Veiga Menéndez, *Alberto Muñoz-Ortiz*, and David Vilares. #link("http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6673")[_On the Impact of Syntactic Infusion for Gender Categorization Across Contextual Dimensions_]. Revista de Procesamiento de Lenguaje Natural, 2025.
+- Inés Veiga Menéndez, *Alberto Muñoz-Ortiz*, and David Vilares. #link("http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6673")[_On the Impact of Syntactic Infusion for Gender Categorization Across Contextual Dimensions_]. Procesamiento del Lenguaje Natural, 2025.
+- David Vilares and *Alberto Muñoz-Ortiz*. #link("https://ceur-ws.org/Vol-3729/p15_rev.pdf")[_From Tokens to Trees: Mapping Syntactic Structures in the Deserts of Data-Scarce Languages_]. SEPLN 2024 (project paper).
 - *Alberto Muñoz-Ortiz*, Carlos Gómez-Rodríguez, and David Vilares. #link("https://portalinvestigacion.udc.gal/documentos/67e30317d40c1252cde1f95d?lang=gl")[_Demographic Background Prompting Does Not Affect Linguistic Features on LLM-Generated News Texts_]. XoveTIC 2024.
 - *Alberto Muñoz-Ortiz*, David Vilares, and Carlos Gómez-Rodríguez. #link("https://aclanthology.org/2023.ijcnlp-main.23/")[_Assessment of Pre-Trained Models Across Languages and Grammars_]. IJCNLP-AACL 2023.
 - *Alberto Muñoz-Ortiz* and David Vilares. #link("https://ruc.udc.es/dspace/handle/2183/33478")[_LyS A Coruña at GUA-SPA\@IberLEF2023: Multi-Task Learning with Large Language Model Encoders for Guarani-Spanish Code Switching Analysis_]. IberLEF 2023.

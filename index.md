@@ -88,7 +88,7 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
     <li>
       <h3><a href="http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6673">On the Impact of Syntactic Infusion for Gender Categorization Across Contextual Dimensions</a></h3>
       <p class="pub-authors">Inés Veiga Menéndez, <strong>Alberto Muñoz-Ortiz</strong>, and David Vilares.</p>
-      <p class="pub-venue">Revista de Procesamiento de Lenguaje Natural, 2025.</p>
+      <p class="pub-venue">Procesamiento del Lenguaje Natural, 2025.</p>
     </li>
   </ul>
 </section>
@@ -101,6 +101,11 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
       <p class="pub-authors"><strong>Alberto Muñoz-Ortiz</strong>, Carlos Gómez-Rodríguez, and David Vilares.</p>
       <p class="pub-venue">Artificial Intelligence Review, 2024.</p>
       <p class="pub-code"><a href="https://github.com/amunozo/linguistic_patterns_LLMs" aria-label="Code for Contrasting Linguistic Patterns in Human and LLM-Generated News Text">View code</a></p>
+    </li>
+    <li>
+      <h3><a href="https://ceur-ws.org/Vol-3729/p15_rev.pdf">From Tokens to Trees: Mapping Syntactic Structures in the Deserts of Data-Scarce Languages</a></h3>
+      <p class="pub-authors">David Vilares and <strong>Alberto Muñoz-Ortiz</strong>.</p>
+      <p class="pub-venue">SEPLN 2024 (project paper).</p>
     </li>
     <li>
       <h3><a href="https://portalinvestigacion.udc.gal/documentos/67e30317d40c1252cde1f95d?lang=gl">Demographic Background Prompting Does Not Affect Linguistic Features on LLM-Generated News Texts</a></h3>
