@@ -86,26 +86,28 @@ AI engineer and researcher with a PhD in Computer Science and a BSc in Physics. 
 == Projects
 
 #project(
-  name: "jobfacts: deployed job-posting pipeline and hybrid search service",
+  name: "jobfacts: job-posting pipeline and search service",
   url: "github.com/amunozo/jobfacts",
   dates: "Nov 2026 – present",
 )
-- Daily collector (about 190 boards) in PostgreSQL/pgvector; classifier extracts quoted facts (90–100%, 50 held-out postings).
-- FastAPI hybrid search (RRF) on AWS Lightsail (Docker Compose, Caddy HTTPS); CI accuracy gate, about 940 tests.
+- Extracts facts from job postings with supporting quotes: 90–100% accuracy per field on 50 held-out postings.
+- Runs daily on AWS with FastAPI, Docker and hybrid search in PostgreSQL (pgvector), with accuracy checks in CI.
 
 #project(
-  name: "Hack Apertus 2026: Winner, Track 2A (solo)",
+  name: "Hack Apertus 2026: Track 2A winner (solo)",
   url: "github.com/amunozo/apertus-swissgov-rsd",
   dates: "Oct 2026",
 )
-- Detected word-level meaning differences between translated Swiss government pages using middle-layer hidden states and contrastive surprisal from a frozen Apertus 8B: 37.4 Spearman against human labels, vs. 17.1 for the best released baseline.
+- Marked differences in meaning between translations of Swiss government pages with a frozen Apertus 8B.
+- Reached a Spearman correlation of 37.4 with human labels, against 17.1 for the best released baseline.
 
 #project(
-  name: "Gemma 4 Developer Agent (Kaggle, small-model)",
+  name: "Gemma 4 Developer Agent (Kaggle)",
   url: "github.com/amunozo/gemma4-developer-agent",
   dates: "Sep – Dec 2026",
 )
-- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), raising the solve rate over my earlier agents on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final); audited overfitting on 100 unseen repos.
+- Four-stage coding agent in Google ADK on a 4-bit model, with tool use, separate contexts and automatic checks.
+- Solved 8.9% and 6.7% of tasks on two hidden test sets, up from 4.2% and 3.7% with my earlier versions.
 
 == Education
 

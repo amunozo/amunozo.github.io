@@ -76,28 +76,28 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
 == Projects
 
 #project(
- name: "Hack Apertus 2026: Winner, Track 2A (solo)",
- url: "github.com/amunozo/apertus-swissgov-rsd",
- dates: "Oct 2026",
+  name: "Hack Apertus 2026: Track 2A winner (solo)",
+  url: "github.com/amunozo/apertus-swissgov-rsd",
+  dates: "Oct 2026",
 )
-- Detected word-level meaning differences between parallel Swiss government pages (EN vs. DE, FR, IT) using frozen Apertus 8B: a logistic regression head over middle-layer hidden-state alignment and contrastive surprisal reached 37.4 Spearman on test, vs. 17.1 for the best released baseline.
-- Layer choice mattered most: the benchmark's last-layer recipe scored 6.9 on development data and the best middle layer 30.0. Released the code with a CPU Docker pipeline that reproduces the test score.
+- Marked differences in meaning between translations of Swiss government pages with a frozen Apertus 8B.
+- Reached a Spearman correlation of 37.4 with human labels, against 17.1 for the best released baseline.
 
 #project(
- name: "jobfacts: job-posting pipeline & hybrid search service",
- url: "github.com/amunozo/jobfacts",
- dates: dates-helper(start-date: "Nov 2026", end-date: "present"),
+  name: "jobfacts: job-posting pipeline and search service",
+  url: "github.com/amunozo/jobfacts",
+  dates: "Nov 2026 – present",
 )
-- Collects AI and data postings daily from about 190 employer boards into PostgreSQL (pgvector); a classifier fills a fixed schema with supporting quotes (90–100% across 10 fields on 50 held-out EN/DE/FR postings).
-- Hybrid full-text and vector search (Mistral embeddings, RRF) on AWS Lightsail (FastAPI, Docker Compose, Caddy HTTPS, systemd), with about 940 pytest tests and a CI accuracy gate.
+- Extracts facts from job postings with supporting quotes: 90–100% accuracy per field on 50 held-out postings.
+- Runs daily on AWS with FastAPI, Docker and hybrid search in PostgreSQL (pgvector), with accuracy checks in CI.
 
 #project(
- name: "Gemma 4 Developer Agent (Kaggle, small-model)",
- url: "github.com/amunozo/gemma4-developer-agent",
- dates: "Sep – Dec 2026",
+  name: "Gemma 4 Developer Agent (Kaggle)",
+  url: "github.com/amunozo/gemma4-developer-agent",
+  dates: "Sep – Dec 2026",
 )
-- Four-stage Google ADK coding agent for 4-bit Gemma 4 E4B (isolated context, compile/import/test gates), raising the solve rate over my earlier agents on both hidden sets (4.2% to 8.9% live, 3.7% to 6.7% final).
-- Evaluated changes with paired local vLLM runs (103 leak-filtered dev tasks) and a 118-task / 100-unseen-repo holdout audit that caught test-gate overfitting, ruling out 5+ LoRA adapters and LLM patch judges under frozen bars.
+- Four-stage coding agent in Google ADK on a 4-bit model, with tool use, separate contexts and automatic checks.
+- Solved 8.9% and 6.7% of tasks on two hidden test sets, up from 4.2% and 3.7% with my earlier versions.
 
 #pagebreak()
 
