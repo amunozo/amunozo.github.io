@@ -109,7 +109,7 @@ NLP researcher with a PhD in Computer Science and a BSc in Physics. Research on 
  dates: dates-helper(start-date: "Oct 2021", end-date: "Jun 2026"),
  degree: "Doctorate (PhD) in Computer Science",
 )
-- _Thesis:_ "Encoding, Representation, and Interpretation of Linguistic Structure Across NLP Paradigms". Examines how linguistic structure can support efficient NLP systems and help evaluate language models.
+- _Thesis:_ #link("https://hdl.handle.net/2183/49006")["Encoding, Representation, and Interpretation of Linguistic Structure Across NLP Paradigms"]. Examines how linguistic structure can support efficient NLP systems and help evaluate language models.
 
 #edu(
  institution: "Universidad Nacional de Educación a Distancia (UNED)",

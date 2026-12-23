@@ -168,7 +168,7 @@ description: Alberto Muñoz-Ortiz, AI engineer and researcher in Lausanne. PhD i
   <ul class="edu-list">
     <li>
       <p><strong>Doctorate (PhD) in Computer Science</strong>. University of A Coruña, 2021–2026.</p>
-      <p class="research-thesis">Thesis: <em>"Encoding, Representation, and Interpretation of Linguistic Structure Across NLP Paradigms"</em>. <a href="https://www.udc.gal/en/teses/tese/?codigo=n2223">Thesis record</a>.</p>
+      <p class="research-thesis">Thesis: <em>"Encoding, Representation, and Interpretation of Linguistic Structure Across NLP Paradigms"</em>. <a href="https://hdl.handle.net/2183/49006">Full text</a>.</p>
     </li>
     <li>
       <p><strong>MSc in Language Technologies</strong>. Universidad Nacional de Educación a Distancia (UNED), 2020–2021.</p>
