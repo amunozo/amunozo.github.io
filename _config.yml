@@ -10,6 +10,10 @@ plugins:
 
 defaults:
   - scope:
+      path: "review"
+    values:
+      sitemap: false
+  - scope:
       path: ""
       type: posts
     values:
